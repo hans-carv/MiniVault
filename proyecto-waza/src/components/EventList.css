@@ -1,0 +1,45 @@
+/* --- estilos para cuando carga o da error --- */
+
+.estado-contenedor {
+  text-align: center;
+  padding: 50px;
+  height: 50vh; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+}
+
+
+.mensaje-error {
+  color: #d32f2f;
+}
+
+.mensaje-error h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.mensaje-error p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* boton negro para intentar de nuevo */
+.btn-reintentar {
+  margin-top: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.btn-reintentar:hover {
+  transform: scale(1.05); /* crece un poquito al pasar el mouse */
+  background-color: #333;
+}

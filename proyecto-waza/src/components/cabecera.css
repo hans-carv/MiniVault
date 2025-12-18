@@ -1,0 +1,112 @@
+/* --- header --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  /* se queda pegado arriba */
+  position: fixed;  
+  top: 0; left: 0; right: 0;
+  
+  width: 100%;
+  min-height: 60px;
+  padding: 10px 40px;
+  z-index: 1000; /* siempre encima de todo */
+  box-sizing: border-box;
+  
+  /* estado inicial transparente con letras blancas */
+  color: white;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0));
+  backdrop-filter: blur(2px);
+  
+  /* transicion suave de colores */
+  transition: background-color 0.4s ease, backdrop-filter 0.4s ease, color 0.4s ease;
+}
+
+/* --- cambio al pasar el mouse por el header --- */
+header:hover {
+  background: rgba(255, 255, 255, 0.95); /* fondo blanco */
+  backdrop-filter: blur(8px);
+  color: #000; /* letras negras */
+}
+
+/* --- logo --- */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 70px;
+  margin-top: 15px;
+  margin-right: 10px;
+}
+
+/* --- barra de navegacion --- */
+.navbar {
+  display: flex;
+  justify-content: center;
+}
+
+#nav-list {
+  list-style: none; /* quita los puntos de la lista */
+  display: flex;
+  gap: 50px; /* espacio entre opciones */
+  padding: 0;
+  margin: 0;
+}
+
+/* --- opciones del menu --- */
+.opcion {
+  position: relative;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 900; 
+  letter-spacing: 0.5px;
+  padding: 8px 0;
+  
+  color: white; /* color inicial */
+  opacity: 0.8;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* evita que el texto se rompa */
+}
+
+/* linea animada abajo */
+.opcion::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%; /* empieza invisible */
+  height: 2px;
+  background-color: #172166;
+  transition: width 0.3s ease;
+}
+
+.opcion:hover {
+  opacity: 1;
+}
+
+.opcion:hover::after {
+  width: 100%; /* la linea se expande */
+}
+
+/* cambio de color de letras al pasar mouse por el header */
+header:hover .opcion {
+  color: #000;
+}
+
+/* aseguro que el enlace herede los estilos */
+.opcion a {
+  text-decoration: none;   
+  color: inherit; /* toma el color del padre (blanco o negro) */
+  font-weight: inherit;    
+  display: block;          
+  width: 100%;
+  height: 100%;
+}
+
+/* estilo para la pagina activa */
+.opcion a.active-link {
+  color: #000000; 
+}

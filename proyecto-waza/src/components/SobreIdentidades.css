@@ -1,0 +1,353 @@
+
+.sobre-page-container {
+  width: 100%;
+  overflow-x: hidden;
+  margin-top: 160px; /* margen para la cabecera */
+}
+
+/* --- logo e historia --- */
+.historia-section {
+  padding: 80px 20px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.historia-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* estilo del logo flotante */
+.logo-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.logo-circle {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  /* brillo sutil detras */
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: float 6s ease-in-out infinite;
+}
+
+.main-logo {
+  width: 80%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2)); 
+}
+
+/* animacion de flotar */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+/* texto de la historia */
+.text-box {
+  flex: 1;
+  text-align: left;
+}
+
+.subtitle {
+  color: #000000;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.text-box h2 {
+  font-size: 2.5rem;
+  margin: 0;
+  color: #222;
+  font-family: 'Poppins', sans-serif;
+}
+
+.divider {
+  width: 80px;
+  height: 4px;
+  background-color: #000;
+  margin: 20px 0;
+  border-radius: 2px;
+}
+
+.text-box p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+}
+
+/* galeria creativa */
+.creative-section {
+  padding: 80px 0;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.creative-title {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #333;
+  display: inline-block;
+  position: relative;
+}
+
+.creative-title::after {
+  content: '';
+  width: 60%;
+  height: 4px;
+  background-color: #246ee6;
+  position: absolute;
+  bottom: -10px;
+  left: 20%;
+  border-radius: 2px;
+}
+
+/* contenedor panoramico */
+.gallery-container {
+  display: flex;
+  width: 95vw;
+  max-width: 1800px;
+  height: 450px; 
+  margin: 0 auto;
+  gap: 10px;
+}
+
+.gallery-card {
+  position: relative;
+  flex: 1; 
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: flex 0.7s cubic-bezier(0.25, 0.4, 0.45, 1.4);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* efecto acordeon al pasar el mouse */
+.gallery-card:hover {
+  flex: 5; /* se expande*/
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+  filter: brightness(0.8);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(1);
+}
+
+/* texto dentro de las tarjetas */
+.card-content {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  right: 30px;
+  color: white;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+  transition-delay: 0.1s;
+  text-align: left;
+}
+
+.gallery-card:hover .card-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card-content h3 {
+  font-size: 2rem;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  font-weight: 800;
+  white-space: nowrap;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.card-content p {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.card-shadow {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.gallery-card:hover .card-shadow {
+  opacity: 1;
+}
+
+/* vision estilo revista*/
+.vision-section {
+  padding: 100px 20px;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.section-header {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 80px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  color: #111;
+}
+
+.vision-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+}
+
+.art-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.art-row.derecha { flex-direction: row-reverse; }
+
+/* imagen */
+.art-image-box {
+  flex: 0 0 55%;
+  height: 500px;
+  position: relative;
+  border-radius: 4px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.art-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.art-row:hover .art-image-box img { transform: scale(1.05); }
+
+.marco-decorativo {
+  position: absolute;
+  top: 20px; left: 20px; right: 20px; bottom: 20px;
+  border: 1px solid rgba(255,255,255,0.5);
+  z-index: 2;
+  transition: all 0.5s ease;
+}
+
+.art-row:hover .marco-decorativo {
+  top: 10px; left: 10px; right: 10px; bottom: 10px;
+  border-color: rgba(255,255,255,0.9);
+}
+
+/* texto flotante */
+.art-text-box {
+  flex: 0 0 45%;
+  background: rgb(0, 0, 0);
+  padding: 50px;
+  z-index: 10;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  transition: transform 0.5s ease;
+  color: #009614; /* verde */
+}
+
+.art-text-box h3 {
+  font-size: 2.2rem;
+  margin: 0 0 20px 0;
+  color: #ffea00; /* amarillo */
+  font-family: 'Poppins', serif;
+}
+
+/* superposicion negativa para efecto revista */
+.art-row.izquierda .art-text-box { margin-left: -80px; }
+.art-row.derecha .art-text-box { margin-right: -80px; }
+
+.art-row:hover .art-text-box {
+  transform: translateY(-10px);
+}
+
+.art-subtitle {
+  color: #ff0000; /* rojo */
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.art-line {
+  width: 50px; height: 3px; background: #fff200; margin-bottom: 25px;
+}
+
+/*responsive para tablet y celular */
+@media (max-width: 900px) {
+  /* historia en columna */
+  .historia-container { flex-direction: column; text-align: center; gap: 30px; }
+  .text-box { text-align: center; }
+  .divider { margin: 20px auto; }
+  .logo-circle { width: 250px; height: 250px; }
+
+  /* galeria en columna */
+  .gallery-container { flex-direction: column; height: auto; width: 90%; }
+  .gallery-card { height: 300px; flex: none; width: 100%; }
+  .card-content { opacity: 1; transform: translateY(0); }
+  .card-shadow { opacity: 0.8; }
+
+  /* vision en columna */
+  .art-row, .art-row.derecha { flex-direction: column; }
+  .art-image-box { flex: none; width: 100%; height: 300px; }
+  .art-text-box {
+    flex: none; width: 90%;
+    margin: -50px auto 0 auto !important; /* centrado y subido */
+    text-align: center;
+  }
+  .art-line { margin: 20px auto; }
+}
+
+@media (max-width: 768px) {
+  .gallery-container {
+    width: 90%; 
+  }
+  .gallery-card {
+    height: 300px;
+    flex: none;
+    width: 100%;
+  }
+}

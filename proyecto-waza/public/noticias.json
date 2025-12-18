@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "𝗜𝗗𝗘𝗡𝗧𝗜𝗗𝗔𝗗𝗘𝗦 𝗣𝗥𝗘𝗦𝗘𝗡𝗧𝗘 𝗘𝗡 𝗘𝗟 𝗗Í𝗔 𝗗𝗘𝗟 𝗣𝗘𝗔𝗧𝗢𝗡",
+    "descripcion": "Agradecemos a la Subalcaldia Centro por la invitación a las actividades organizadas por el día del peatón, donde pudimos compartir una hermosa cueca cochabambina con el público presente.",
+    "imagen": "/store/Imagenes/noticias/noticia1.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "𝗜𝗗𝗘𝗡𝗧𝗜𝗗𝗔𝗗𝗘𝗦 𝗘𝗡 𝗟𝗔 𝗙𝗘𝗥𝗜𝗔 𝗖𝗨𝗟𝗧𝗨𝗥𝗔𝗟 𝗗𝗘 𝗠𝗜𝗟 𝗖𝗢𝗟𝗢𝗥𝗘𝗦 𝟮𝟬𝟮𝟱 💃🕺",
+    "descripcion": "Invitamos a todo el público a compartir junto a nosotros la fuerza, el color y la alegría de nuestras danzas. La cita es mañana, domingo 31 de agosto, a Hrs. 12:10 en el Escenario de Danza ubicado en YPFB del prado paceño. ¡Tu presencia y aplauso serán parte de nuestra danza!",
+    "imagen": "/store/Imagenes/noticias/image.png"
+  },
+  {
+    "id": 3,
+    "titulo": "FESTIVAL EN COSTA RICA",
+    "descripcion": "Identidades brilla representando a Bolivia en el Festival de Folklore en Costa Rica.",
+    "imagen": "/store/Imagenes/noticias/noticia3.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "¡𝙀𝙎𝙏𝙍𝙀𝙉𝘼𝙈𝙊𝙎 𝙐𝙉𝘼 𝙉𝙐𝙀𝙑𝘼 𝙋𝙄𝙀𝙇!",
+    "descripcion": "Con mucha emoción compartimos con ustedes la presentación oficial de nuestro nuevo deportivo, un símbolo que representa la esencia, la identidad y el compromiso de nuestro estudio de danza con nuestras raíces y nuestra pasión por el arte.",
+    "imagen": "/store/Imagenes/noticias/NuevoDeportivo.jpg"
+  }
+]

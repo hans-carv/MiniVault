@@ -1,0 +1,134 @@
+/* --- layout general lado a lado --- */
+.layout-inscripciones {
+  display: flex;       
+  flex-direction: row; 
+  align-items: center; 
+  justify-content: center;
+  gap: 40px;           
+  background-color: white;
+  max-width: 1000px;   
+  
+  /* margen arriba para que no choque con el menu */
+  margin: 140px auto 50px; 
+  
+  padding: 0 20px;
+  min-height: 70vh;    
+}
+
+/* --- columna izquierda carrusel --- */
+.carousel-column {
+  flex: 1;
+  height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.carousel-frame {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.carousel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* recorta la imagen para llenar el cuadro */
+  transition: opacity 0.5s ease-in-out;
+}
+
+.carousel-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* --- columna derecha formulario --- */
+.form-column {
+  flex: 0 0 380px; /* ancho fijo para que no se deforme */
+}
+
+.inscripcion-card {
+  background: rgb(47, 120, 183);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eee;
+}
+
+.inscripcion-card h2 {
+  text-align: center;
+  margin-top: 0;
+  font-size: 1.6rem;
+}
+
+.inscripcion-card p {
+  text-align: center;
+  background: rgb(47, 120, 183);
+  color: #000000;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+/* estilos de los inputs */
+.form-group { 
+  margin-bottom: 15px; 
+}
+
+.form-group label { 
+  display: block; 
+  margin-bottom: 5px; 
+  font-weight: bold; 
+  font-size: 0.85rem; 
+  color: #000000;
+}
+
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  background-color: rgb(0, 0, 0);
+  color: white; 
+}
+
+/* boton de enviar */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submit-btn:hover { 
+  background-color: #333; 
+}
+
+/* --- responsive para celulares --- */
+@media (max-width: 768px) {
+  .layout-inscripciones {
+    flex-direction: column; /* se pone uno abajo del otro */
+    gap: 20px;
+    margin-top: 100px; /* ajustamos un poco el margen en movil */
+  }
+  
+  .carousel-column {
+    width: 100%;
+    height: 250px; /* carrusel mas bajito */
+  }
+  
+  .form-column {
+    flex: none;
+    width: 100%; /* formulario ocupa todo el ancho */
+  }
+}

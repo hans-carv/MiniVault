@@ -1,0 +1,213 @@
+
+.presentaciones {
+  padding: 24px;
+  margin-top: 20px;
+  background-color: white;
+  color: black;
+}
+
+.view-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* --- lista de eventos --- */
+.event-list {
+  display: grid;
+  /* las columnas se acomodan solas */
+  grid-template-columns: repeat(auto-fit, minmax(180px, 250px));
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px; 
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* --- tarjeta del evento --- */
+.event-card {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* sea un cuadrado perfecto */
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  background: white;
+}
+
+.event-card:hover {
+  transform: translateY(-5px); /* saltito al pasar el mouse */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  z-index: 2;
+}
+
+.event-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* informacion que aparece abajo */
+.event-info {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  padding: 10px;
+  transform: translateY(100%); /* escondido abajo inicialmente */
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+/* al pasar el mouse sube la info */
+.event-card:hover .event-info {
+  transform: translateY(0);
+}
+
+.event-title {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.event-date, .event-location {
+  font-size: 0.7rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* --- estado finalizado o expirado --- */
+.event-card.expired {
+  cursor: not-allowed;
+  position: relative;
+}
+
+/* capa negra para oscurecer lo viejo */
+.overlay-expired {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.event-card.expired .event-image {
+  filter: grayscale(100%); /* se vuelve blanco y negro */
+}
+
+/* etiqueta roja de finalizado */
+.status-badge {
+  display: inline-block;
+  background-color: #ff4444;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin-top: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* --- selector de asientos --- */
+.ticket-selector {
+  margin-top: 24px;
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.zone {
+  margin-bottom: 30px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+/*  asiento disponible normal */
+.seat {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background-color: #e0e0e0; /* gris */
+  color: #333;
+  border: 1px solid #ccc;
+  margin: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: bold;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.seat:hover {
+  transform: scale(1.15);
+  background-color: #d6d6d6;
+  z-index: 2;
+}
+
+/*asiento seleccionado por el usuario */
+.seat.selected {
+  background-color: #d32f2f; /*rojo intenso */
+  color: white;
+  border: 2px solid #b71c1c;
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(211, 47, 47, 0.5);
+}
+
+/* asiento ocupado o vendido */
+.seat.occupied {
+  background-color: #444; /* oscuro porque ya no sirve */
+  color: #888;
+  border: 1px solid #333;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.seat.occupied:hover {
+  transform: none;
+  background-color: #444;
+}
+
+/* --- botones de accion --- */
+.actions {
+  margin-top: 30px;
+}
+
+.buy-btn, .cancel-btn {
+  padding: 12px 24px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  font-size: 1rem;
+  transition: opacity 0.2s;
+}
+
+.buy-btn {
+  background-color: #000;
+  color: white;
+}
+
+.cancel-btn {
+  background-color: #ddd;
+  color: #333;
+}
+
+.buy-btn:hover, .cancel-btn:hover {
+  opacity: 0.8;
+}

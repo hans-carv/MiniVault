@@ -1,0 +1,44 @@
+/* estilos para cuando carga o da error en noticias */
+
+.noticias-status-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+  text-align: center;
+  background-color: white;
+}
+
+/* estilo rojo para cuando algo sale mal */
+.error-mode {
+  color: #d32f2f;
+}
+
+.error-mode h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.error-mode p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* boton para intentar de nuevo */
+.btn-retry {
+  margin-top: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: opacity 0.3s ease;
+}
+
+.btn-retry:hover {
+  opacity: 0.8; 
+}

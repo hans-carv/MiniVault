@@ -10,9 +10,9 @@ export default function Cabecera() {
       <div className="logo">
         {/* el logo tambien nos lleva al inicio */}
         <NavLink to="/">
-          <img src="/store/Imagenes/logoIdentidades.png" alt="Logo Identidades" />
+          <img src="/store/Imagenes/logoIdentidades.png" alt="Logo MiniVault" />
         </NavLink>
-        <h1 className="ballet">Identidades</h1> 
+        <h1 className="ballet">MiniVault</h1> 
       </div>
 
       <nav className="navbar">

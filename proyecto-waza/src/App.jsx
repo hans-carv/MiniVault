@@ -12,10 +12,6 @@ import InscripcionesP from './components/InscripcionesP';
 import SobreIdentidades from './components/SobreIdentidades';
 
 
-
-
-
-
 function App() {
   return (
     <BrowserRouter>

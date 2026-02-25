@@ -136,33 +136,30 @@ const Home = () => {
       {/* 2 frase  */}
       <section className="informacion">
         <h2 ref={textRef} className={isVisible ? "replay-animation" : ""}>
-          Disciplina en el cuerpo, pasión en el alma y Bolivia en el corazón
+          El ciudado no cuesta nada, el descuido puede costarte tu cuenta
         </h2>
       </section>
 
       {/* 3 novedades */}
       <section className="novedades">
-        <h2>Novedades</h2>
+        <h2>Beneficios de MiniVault</h2>
         <div className="noticias">
           <div className="noticia1">
-            <img src="/store/Imagenes/noticias/noticia1.jpg" alt="Día del Peatón" />
+            <img src="/store/Imagenes/noticias/noticia1.avif" alt="Día del Peatón" />
             <div className="overlay">
-              <h3>Día del Peatón</h3>
-              <p>Identidades se presentó este día del peatón en el Stadium Hernando Siles, alegrando el día con una cueca cochala.</p>
+              <h3>Seguridad</h3>
             </div>
           </div>
           <div className="noticia1">
             <img src="/store/Imagenes/noticias/noti2.jpg" alt="Feria Mil Colores" />
             <div className="overlay">
-              <h3>Feria Mil Colores</h3>
-              <p>Participación especial en la feria del prado "Mil colores" celebrando el bicentenario de Bolivia</p>
+              <h3>Evitar Confusiones</h3>
             </div>
           </div>
           <div className="noticia1">
             <img src="/store/Imagenes/noticias/noticia3.jpg" alt="Festival Costa Rica" />
             <div className="overlay">
-              <h3>Costa Rica</h3>
-              <p>Identidades brilla representando a Bolivia en el Festival de Folklore en Costa Rica</p>
+              <h3>Registra tus cuentas</h3>
             </div>
           </div>
         </div>
@@ -170,7 +167,7 @@ const Home = () => {
 
       {/* 4 ultima presentacion */}
       <section className="presentacion">
-        <h2>Última Presentación</h2>
+        <h2>Consulta tujs servicios</h2>
         <div className="banner">
           <img src="/store/Imagenes/banners/ultimoBanner.jpeg" alt="Banner de presentación" />
           <div className="banner_overlayp">
@@ -182,7 +179,7 @@ const Home = () => {
 
       {/* 5 elencos, e inscripciones */}
       <section className="elencos">
-        <h2>Inscríbete a Diversos Elencos</h2>
+        <h2>Inicia Sesion en MiniVault</h2>
         <div className="bailes">
           {grupos.map((grupo, index) => (
             <div key={index} className={`cuerpo ${grupo.clase}`}>

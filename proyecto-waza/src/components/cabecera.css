@@ -79,7 +79,7 @@ header:hover {
   bottom: 0;
   width: 0%; /* empieza invisible */
   height: 2px;
-  background-color: #172166;
+  background-color: #373f78;
   transition: width 0.3s ease;
 }
 
@@ -108,5 +108,5 @@ header:hover .opcion {
 
 /* estilo para la pagina activa */
 .opcion a.active-link {
-  color: #000000; 
+  color: #0f2144; 
 }
